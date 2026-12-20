@@ -4,7 +4,7 @@ import { GLTFLoader } from './lib/addons/loaders/GLTFLoader.js';
 const $ = s => document.querySelector(s);
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* Tal's Google Apps Script web app (ends in /exec). Empty = the email form stays hidden. */
-const SIGNUP_URL = '';
+const SIGNUP_URL = 'https://script.google.com/macros/s/AKfycbzlGYJz20tUnsy8iVryVBXtK6Xr4RBCcLGosn3h71uSmNSbnFClUVo6zxnInU5F1BsMiQ/exec';
 
 /* ---------- products ---------- */
 const P = [
